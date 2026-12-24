@@ -1,0 +1,30 @@
+[
+  {
+    "slot": "d7b0fd1f",
+    "sha": "d7b0fd1f",
+    "branch": "dependabot/gradle/org.springframework.boot-spring-boot-dependencies-4.2.1",
+    "subject": "Bump org.springframework.boot:spring-boot-dependencies",
+    "date": "2026-12-24 04:26"
+  },
+  {
+    "slot": "7da3994b",
+    "sha": "7da3994b",
+    "branch": "dependabot/gradle/gradle-wrapper-9.9.4",
+    "subject": "Bump gradle-wrapper from 9.9.2 to 9.9.4",
+    "date": "2026-12-17 04:26"
+  },
+  {
+    "slot": "f18cdc23",
+    "sha": "f18cdc23",
+    "branch": "dependabot/gradle/gradle-wrapper-9.9.2",
+    "subject": "Bump gradle-wrapper from 9.9.1 to 9.9.2",
+    "date": "2026-11-26 04:31"
+  },
+  {
+    "slot": "main",
+    "sha": "9871edf7",
+    "branch": "main",
+    "subject": "Merge pull request #21 from thymekit/feature/readme",
+    "date": "2026-08-24 16:10"
+  }
+]
